@@ -1,12 +1,12 @@
 {
     "##": "Vigil's Scoop manifest, for the godspeedhq/scoop-vigil bucket. Written from packaging/scoop/vigil.json.in in the Vigil repository by tools/release/tap-bucket.sh, from a release's signed SHA256SUMS: change it there, not in the bucket.",
-    "version": "1.5.15",
+    "version": "1.5.16",
     "description": "Job scheduler, supervisor and metrics forwarder, written only in the shells that ship with each OS.",
     "homepage": "https://github.com/godspeedhq/vigil",
     "license": "Apache-2.0",
-    "url": "https://github.com/godspeedhq/vigil/releases/download/v1.5.15/vigil-1.5.15.zip",
-    "hash": "e8c0a9f7ba1d43911fc8210678aaaee96a93f5a5b20a4ec38af537b7a671dcee",
-    "extract_dir": "vigil-1.5.15",
+    "url": "https://github.com/godspeedhq/vigil/releases/download/v1.5.16/vigil-1.5.16.zip",
+    "hash": "b8bc7236a2729c91f80aae800f7ba9daf18383134137cf3095b74da8ee2fd26f",
+    "extract_dir": "vigil-1.5.16",
     "installer": {
         "script": [
             "# The package manager owns the program (18.6): self update leaves it to Scoop, and the root is",
